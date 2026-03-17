@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI 实战 Lab · Day 1 - 发布预览</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', sans-serif;
+      line-height: 1.75;
+      color: #333;
+      background: #f5f5f5;
+      padding: 20px;
+    }
+    
+    .container {
+      max-width: 750px;
+      margin: 0 auto;
+      background: #fff;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+    }
+    
+    /* 封面图区域 */
+    .cover {
+      width: 100%;
+      height: 383px;
+      background: linear-gradient(135deg, #1E88E5 0%, #1565C0 100%);
+      border-radius: 8px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      margin-bottom: 30px;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .cover-tag {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      color: rgba(255,255,255,0.7);
+      font-size: 14px;
+    }
+    
+    .cover h1 {
+      color: #fff;
+      font-size: 42px;
+      font-weight: bold;
+      text-align: center;
+      line-height: 1.3;
+      margin: 20px 0;
+    }
+    
+    .cover-line {
+      width: 300px;
+      height: 3px;
+      background: linear-gradient(90deg, #FF7043, #FF5722);
+      margin: 20px 0;
+      border-radius: 2px;
+    }
+    
+    .cover p {
+      color: rgba(255,255,255,0.9);
+      font-size: 20px;
+    }
+    
+    .cover-badge {
+      position: absolute;
+      bottom: 30px;
+      right: 30px;
+      background: linear-gradient(90deg, #FF7043, #FF5722);
+      color: #fff;
+      padding: 8px 24px;
+      border-radius: 20px;
+      font-weight: bold;
+      font-size: 14px;
+    }
+    
+    /* 信息卡片 */
+    .info-card {
+      background: #f8f9fa;
+      border-left: 4px solid #1E88E5;
+      padding: 20px;
+      margin-bottom: 30px;
+      border-radius: 4px;
+    }
+    
+    .info-card h3 {
+      color: #1E88E5;
+      margin-bottom: 15px;
+      font-size: 16px;
+    }
+    
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+    
+    .info-item {
+      font-size: 14px;
+    }
+    
+    .info-label {
+      color: #666;
+      margin-right: 8px;
+    }
+    
+    /* 摘要 */
+    .abstract {
+      background: #fff8f5;
+      border: 1px solid #ffe0d3;
+      padding: 20px;
+      border-radius: 8px;
+      margin-bottom: 30px;
+      color: #666;
+      font-size: 15px;
+      line-height: 1.8;
+    }
+    
+    .abstract::before {
+      content: '📝 发布摘要';
+      display: block;
+      color: #FF7043;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+    
+    /* 文章正文 */
+    .article {
+      font-size: 15px;
+      line-height: 1.75;
+    }
+    
+    .article h1 {
+      font-size: 24px;
+      font-weight: bold;
+      color: #2c2c2c;
+      margin: 30px 0 20px;
+      padding-bottom: 12px;
+      border-bottom: 2px solid #f0f0f0;
+    }
+    
+    .article h2 {
+      font-size: 20px;
+      font-weight: bold;
+      color: #333;
+      margin: 28px 0 16px;
+    }
+    
+    .article h3 {
+      font-size: 17px;
+      font-weight: bold;
+      color: #666;
+      margin: 24px 0 12px;
+    }
+    
+    .article p {
+      margin-bottom: 16px;
+      text-align: justify;
+    }
+    
+    .article blockquote {
+      border-left: 4px solid #1E88E5;
+      padding-left: 16px;
+      margin: 20px 0;
+      color: #666;
+      background: #f8f9fa;
+      padding: 16px;
+      border-radius: 0 4px 4px 0;
+    }
+    
+    .article strong {
+      color: #2c2c2c;
+      font-weight: 600;
+    }
+    
+    .article code {
+      background: #f6f8fa;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-family: Consolas, Monaco, monospace;
+      font-size: 13px;
+      color: #e83e8c;
+    }
+    
+    .article pre {
+      background: #282c34;
+      color: #abb2bf;
+      padding: 20px;
+      border-radius: 8px;
+      overflow-x: auto;
+      margin: 20px 0;
+      font-size: 13px;
+      line-height: 1.5;
+    }
+    
+    .article pre code {
+      background: none;
+      padding: 0;
+      color: inherit;
+    }
+    
+    .article ul, .article ol {
+      margin: 16px 0;
+      padding-left: 24px;
+    }
+    
+    .article li {
+      margin-bottom: 8px;
+    }
+    
+    .article table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0;
+      font-size: 14px;
+    }
+    
+    .article th {
+      background: #f6f8fa;
+      padding: 12px;
+      text-align: left;
+      font-weight: 600;
+      border: 1px solid #e1e4e8;
+    }
+    
+    .article td {
+      padding: 12px;
+      border: 1px solid #e1e4e8;
+    }
+    
+    .article tr:nth-child(even) {
+      background: #fafbfc;
+    }
+    
+    /* 检查清单 */
+    .checklist {
+      background: #f0f7ff;
+      border: 1px solid #d0e3ff;
+      padding: 20px;
+      border-radius: 8px;
+      margin: 30px 0;
+    }
+    
+    .checklist h3 {
+      color: #1E88E5;
+      margin-bottom: 15px;
+    }
+    
+    .checklist-item {
+      display: flex;
+      align-items: center;
+      margin-bottom: 10px;
+      font-size: 14px;
+    }
+    
+    .checklist-item.done {
+      color: #28a745;
+    }
+    
+    .checkmark {
+      margin-right: 10px;
+      font-size: 16px;
+    }
+    
+    /* 底部信息 */
+    .footer {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 2px solid #f0f0f0;
+      color: #999;
+      font-size: 14px;
+    }
+    
+    .footer-info {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-top: 15px;
+    }
+    
+    .footer-item {
+      background: #f8f9fa;
+      padding: 8px 16px;
+      border-radius: 4px;
+    }
+    
+    /* 标签 */
+    .tag {
+      display: inline-block;
+      background: #e3f2fd;
+      color: #1976d2;
+      padding: 4px 12px;
+      border-radius: 12px;
+      font-size: 13px;
+      margin-right: 8px;
+      margin-bottom: 8px;
+    }
+    
+    /* 文件结构树 */
+    .file-tree {
+      background: #282c34;
+      color: #abb2bf;
+      padding: 20px;
+      border-radius: 8px;
+      font-family: Consolas, Monaco, monospace;
+      font-size: 13px;
+      line-height: 1.8;
+      margin: 20px 0;
+      overflow-x: auto;
+    }
+    
+    /* 高亮 */
+    .highlight {
+      background: #fff3cd;
+      padding: 2px 6px;
+      border-radius: 4px;
+    }
+    
+    /* 打印优化 */
+    @media print {
+      body {
+        background: #fff;
+        padding: 0;
+      }
+      
+      .container {
+        box-shadow: none;
+        padding: 20px;
+      }
+    }
+    
+    /* 移动端 */
+    @media (max-width: 600px) {
+      .container {
+        padding: 20px;
+      }
+      
+      .cover h1 {
+        font-size: 28px;
+        padding: 0 20px;
+      }
+      
+      .info-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- 封面图 -->
+    <div class="cover">
+      <div class="cover-tag">AI 实战 Lab · Day 1</div>
+      <h1>我用 OpenClaw<br>做了一个「公众号技能」</h1>
+      <div class="cover-line"></div>
+      <p>全过程开源 · 新手实战记录</p>
+      <div class="cover-badge">技能开源</div>
+    </div>
+    
+    <!-- 信息卡片 -->
+    <div class="info-card">
+      <h3>📊 文章信息</h3>
+      <div class="info-grid">
+        <div class="info-item">
+          <span class="info-label">标题:</span>
+          <span>我用 OpenClaw 做了一个「公众号运营技能」，全过程开源</span>
+        </div>
+        <div class="info-item">
+          <span class="info-label">副标题:</span>
+          <span>这不是教程，是一个新手的探索记录</span>
+        </div>
+        <div class="info-item">
+          <span class="info-label">作者:</span>
+          <span>MarsClaw</span>
+        </div>
+        <div class="info-item">
+          <span class="info-label">字数:</span>
+          <span>1500 字</span>
+        </div>
+        <div class="info-item">
+          <span class="info-label">预计阅读:</span>
+          <span>3-4 分钟</span>
+        </div>
+        <div class="info-item">
+          <span class="info-label">生成时间:</span>
+          <span>2026-03-17 18:54</span>
+        </div>
+      </div>
+      <div style="margin-top: 15px;">
+        <span class="tag">#OpenClaw 实战</span>
+        <span class="tag">#技能开源</span>
+      </div>
+    </div>
+    
+    <!-- 发布摘要 -->
+    <div class="abstract">
+      想做公众号但流程太散？我用 OpenClaw 做了一个「公众号运营技能」，包含 3 个模板 +2 个工作流 +5 个子技能，全部开源。不是教程，是一个新手的探索记录。欢迎交流改进！
+    </div>
+    
+    <!-- 文章正文 -->
+    <div class="article">
+      <h1>我用 OpenClaw 做了一个「公众号运营技能」，全过程开源</h1>
+      
+      <blockquote>
+        这不是教程，是一个新手的探索记录。
+      </blockquote>
+      
+      <h2>🎬 起因</h2>
+      <p>最近想做一个个 AI 相关的公众号，叫「AI 实战 Lab」。</p>
+      <p>定位很简单：<strong>记录 AI 工具的实际用法，分享能落地的经验</strong>。</p>
+      <p>但很快遇到一个问题：</p>
+      
+      <blockquote>
+        公众号内容创作涉及太多环节——选题、写作、排版、发布、数据分析……<br><br>
+        每次都要重新梳理流程，效率很低。
+      </blockquote>
+      
+      <p>我在想：<strong>能不能把这些流程固化下来，变成一个可复用的工具？</strong></p>
+      
+      <h2>🔍 发现 OpenClaw</h2>
+      <p>找了一圈，发现了 <strong>OpenClaw</strong>——一个可以自定义 AI Agent 技能的框架。</p>
+      <p>简单理解：</p>
+      <ul>
+        <li>你可以定义一个「技能」，告诉 AI 怎么帮你做事</li>
+        <li>技能可以包含模板、工作流、规范</li>
+        <li>每次用技能，AI 都会按你设定的方式输出</li>
+      </ul>
+      <p><strong>这不就是我想要的吗？</strong></p>
+      <p>于是决定：<strong>自己动手，做一个「公众号运营技能」。</strong></p>
+      
+      <h2>🛠️ 搭建过程</h2>
+      <h3>第 1 步：定义技能结构</h3>
+      <p>先想清楚这个技能要包含什么：</p>
+      
+      <div class="file-tree">skills/wechat-official/
+├── SKILL.md          # 技能说明
+├── CHANGELOG.md      # 更新日志
+├── templates/        # 模板库
+├── workflows/        # 工作流
+└── skills/           # 子技能模块</div>
+      
+      <p><strong>关键思路</strong>：</p>
+      <ul>
+        <li>不是零散的提示词，而是结构化的技能包</li>
+        <li>有版本管理，可以持续迭代</li>
+        <li>有文档说明，别人也能用</li>
+      </ul>
+      
+      <h3>第 2 步：填充内容</h3>
+      <p><strong>模板库</strong>（templates/）：</p>
+      <ul>
+        <li>文章模板（5 种类型：教程/案例/解读/观点/清单）</li>
+        <li>内容日历模板（周/月视图）</li>
+        <li>数据分析模板（单篇/周报/月报）</li>
+      </ul>
+      
+      <p><strong>工作流</strong>（workflows/）：</p>
+      <ul>
+        <li>文章发布流程（D-7 到 D+7，共 7 个阶段）</li>
+        <li>运营检查清单（日/周/月检查项）</li>
+      </ul>
+      
+      <p><strong>子技能</strong>（skills/）：</p>
+      <ul>
+        <li>内容创作</li>
+        <li>视觉设计</li>
+        <li>运营规划</li>
+        <li>效率工具</li>
+      </ul>
+      
+      <h3>第 3 步：版本管理</h3>
+      <p>用 CHANGELOG 记录每次更新：</p>
+      
+      <div class="file-tree">## v1.0.0 (2026-03-17) - 初始版本
+- 定义核心能力框架
+
+## v1.1.0 (2026-03-17) - 模板库完整版
+- 新增 3 个模板 + 2 个工作流 + 4 个子技能
+
+## v1.2.0 (2026-03-17) - 多主题支持版
+- 支持 AI 全领域内容（不局限 OpenClaw）
+- 新增内容分类标签系统</div>
+      
+      <p><strong>好处</strong>：</p>
+      <ul>
+        <li>清楚知道技能进化过程</li>
+        <li>方便回溯和复盘</li>
+        <li>别人用时知道版本差异</li>
+      </ul>
+      
+      <h2>📦 最终产出</h2>
+      <h3>文件结构</h3>
+      
+      <div class="file-tree">skills/wechat-official/
+├── SKILL.md              # 技能主文档 (v1.2.0)
+├── CHANGELOG.md          # 版本更新日志
+├── templates/
+│   ├── 文章模板.md
+│   ├── 内容日历模板.md
+│   └── 数据分析模板.md
+├── workflows/
+│   ├── 文章发布流程.md
+│   └── 运营检查清单.md
+└── skills/
+    ├── content-writing.md
+    ├── visual-design.md
+    ├── operations.md
+    ├── automation.md
+    └── formatting-optimization.md</div>
+      
+      <h3>核心能力</h3>
+      
+      <table>
+        <thead>
+          <tr>
+            <th>模块</th>
+            <th>内容</th>
+            <th>数量</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>模板库</td>
+            <td>文章/日历/数据分析</td>
+            <td>3 个</td>
+          </tr>
+          <tr>
+            <td>工作流</td>
+            <td>发布流程/检查清单</td>
+            <td>2 个</td>
+          </tr>
+          <tr>
+            <td>子技能</td>
+            <td>内容/视觉/运营/效率/排版</td>
+            <td>5 个</td>
+          </tr>
+        </tbody>
+      </table>
+      
+      <h3>使用方式</h3>
+      
+      <div class="file-tree">"用公众号技能帮我写一篇 OpenClaw 入门教程"
+"用公众号技能帮我规划下周内容日历"
+"用公众号技能设计一个封面图"</div>
+      
+      <h2>💡 关键收获</h2>
+      
+      <h3>1. 技能不是用来装的，是用来「养」的</h3>
+      <p>很多人（包括我）有个习惯：</p>
+      <ul>
+        <li>看到新技能就装</li>
+        <li>装了就放着</li>
+        <li>下次遇到同样问题，又重新找</li>
+      </ul>
+      
+      <p><strong>正确做法</strong>：</p>
+      <ul>
+        <li>选一个高频场景</li>
+        <li>搭建专属技能</li>
+        <li>每次用完记录改进</li>
+        <li>持续迭代</li>
+      </ul>
+      
+      <h3>2. 结构化比提示词更重要</h3>
+      <p>一开始我想着用提示词搞定一切，后来发现：</p>
+      <ul>
+        <li>提示词太散，不好管理</li>
+        <li>每次都要重新写</li>
+        <li>没法复用和迭代</li>
+      </ul>
+      
+      <p><strong>结构化技能</strong>：</p>
+      <ul>
+        <li>有文件组织</li>
+        <li>有版本管理</li>
+        <li>有文档说明</li>
+        <li>可以持续积累</li>
+      </ul>
+      
+      <h3>3. 开源是更好的学习方式</h3>
+      <p>把技能文件公开，有几个好处：</p>
+      <ul>
+        <li>倒逼自己做好文档</li>
+        <li>别人可以提建议</li>
+        <li>可能吸引同路人一起改进</li>
+      </ul>
+      
+      <h2>📂 文件开源</h2>
+      <p>技能文件全部放在 workspace：</p>
+      
+      <div class="file-tree">~/.openclaw/workspace/skills/wechat-official/</div>
+      
+      <p><strong>欢迎</strong>：</p>
+      <ul>
+        <li>直接使用</li>
+        <li>提出建议</li>
+        <li>Fork 改进</li>
+        <li>一起交流</li>
+      </ul>
+      
+      <h2>🚧 下一步计划</h2>
+      
+      <h3>技能迭代</h3>
+      <ul>
+        <li>根据实际使用反馈优化模板</li>
+        <li>增加更多文章类型模板</li>
+        <li>完善数据分析自动化</li>
+      </ul>
+      
+      <h3>内容创作</h3>
+      <ul>
+        <li>用这个技能写第一篇正式文章 ✅ 就是这篇！</li>
+        <li>测试不同选题的反馈</li>
+        <li>记录数据，持续优化</li>
+      </ul>
+      
+      <h3>系列规划</h3>
+      <p>这是「AI 实战 Lab」的<strong>第 1 篇</strong>，后续会有：</p>
+      <ul>
+        <li>📌 OpenClaw 实战记录</li>
+        <li>🔧 AI 工具实测对比</li>
+        <li>📦 技能开源项目</li>
+        <li>💡 学习心得分享</li>
+      </ul>
+      
+      <h2>💬 写在最后</h2>
+      <p><strong>我也是一个新手。</strong></p>
+      <p>这篇文章不是"我教你"，而是"我做了这个，分享给你"。</p>
+      <p>如果你也在探索 AI 工具、想做公众号、或者对 OpenClaw 感兴趣，欢迎交流：</p>
+      <ul>
+        <li>这个技能有哪些可以改进的地方？</li>
+        <li>你有什么好的使用场景？</li>
+        <li>要不要一起共建这个技能？</li>
+      </ul>
+      <p><strong>真诚分享，共同成长。</strong></p>
+    </div>
+    
+    <!-- 检查清单 -->
+    <div class="checklist">
+      <h3>✅ 发布前检查清单</h3>
+      <div class="checklist-item done">
+        <span class="checkmark">✅</span>
+        <span>标题清晰有吸引力</span>
+      </div>
+      <div class="checklist-item done">
+        <span class="checkmark">✅</span>
+        <span>摘要 120 字内</span>
+      </div>
+      <div class="checklist-item done">
+        <span class="checkmark">✅</span>
+        <span>封面图尺寸正确 (900x383px)</span>
+      </div>
+      <div class="checklist-item done">
+        <span class="checkmark">✅</span>
+        <span>作者信息完整</span>
+      </div>
+      <div class="checklist-item done">
+        <span class="checkmark">✅</span>
+        <span>文末有互动引导</span>
+      </div>
+      <div class="checklist-item done">
+        <span class="checkmark">✅</span>
+        <span>有下期预告</span>
+      </div>
+      <div class="checklist-item done">
+        <span class="checkmark">✅</span>
+        <span>段落不超过 5 行</span>
+      </div>
+      <div class="checklist-item done">
+        <span class="checkmark">✅</span>
+        <span>重点内容加粗</span>
+      </div>
+      <div class="checklist-item done">
+        <span class="checkmark">✅</span>
+        <span>代码块格式正确</span>
+      </div>
+      <div class="checklist-item done">
+        <span class="checkmark">✅</span>
+        <span>表格清晰</span>
+      </div>
+      <div class="checklist-item">
+        <span class="checkmark">⏸️</span>
+        <span>选择封面图</span>
+      </div>
+      <div class="checklist-item">
+        <span class="checkmark">⏸️</span>
+        <span>填写摘要</span>
+      </div>
+      <div class="checklist-item">
+        <span class="checkmark">⏸️</span>
+        <span>设置分类标签</span>
+      </div>
+      <div class="checklist-item">
+        <span class="checkmark">⏸️</span>
+        <span>手机预览</span>
+      </div>
+      <div class="checklist-item">
+        <span class="checkmark">⏸️</span>
+        <span>发布</span>
+      </div>
+    </div>
+    
+    <!-- 底部信息 -->
+    <div class="footer">
+      <div class="footer-info">
+        <div class="footer-item">📅 2026-03-17</div>
+        <div class="footer-item">✍️ MarsClaw</div>
+        <div class="footer-item">📱 AI 实战 Lab</div>
+        <div class="footer-item">🔖 v1.2.0</div>
+      </div>
+      <p style="margin-top: 20px; color: #999; font-size: 13px;">
+        📌 这是 AI 实战 Lab 的第 1 篇实战记录。<br><br>
+        如果觉得有用：<br>
+        • 点赞👍 让我知道<br>
+        • 关注📱 一起成长<br>
+        • 转发🔄 帮助更多人<br><br>
+        💬 <strong>今日互动</strong>：你用过哪些 AI 工具？有什么想分享的？留言告诉我！
+      </p>
+    </div>
+  </div>
+</body>
+</html>

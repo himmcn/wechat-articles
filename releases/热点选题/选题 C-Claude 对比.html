@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>热点选题 C - AI 工具对比</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', sans-serif; line-height: 1.75; color: #333; background: #f5f5f5; padding: 20px; }
+    .container { max-width: 750px; margin: 0 auto; background: #fff; padding: 40px; border-radius: 12px; box-shadow: 0 2px 12px rgba(0,0,0,0.08); }
+    .cover { width: 100%; height: 383px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border-radius: 8px; display: flex; flex-direction: column; justify-content: center; align-items: center; margin-bottom: 30px; position: relative; }
+    .cover-tag { position: absolute; top: 20px; left: 20px; color: rgba(255,255,255,0.9); font-size: 14px; font-weight: bold; background: rgba(0,0,0,0.3); padding: 6px 12px; border-radius: 20px; }
+    .cover h1 { color: #fff; font-size: 36px; font-weight: bold; text-align: center; line-height: 1.3; margin: 20px 40px; text-shadow: 2px 2px 4px rgba(0,0,0,0.3); }
+    .cover-line { width: 250px; height: 4px; background: rgba(255,255,255,0.8); margin: 15px 0; border-radius: 2px; }
+    .cover p { color: rgba(255,255,255,0.95); font-size: 18px; font-weight: 500; }
+    .info-card { background: #f8f9fa; border-left: 4px solid #667eea; padding: 20px; margin-bottom: 30px; border-radius: 4px; }
+    .info-card h3 { color: #667eea; margin-bottom: 15px; font-size: 16px; }
+    .info-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    .info-item { font-size: 14px; }
+    .info-label { color: #666; margin-right: 8px; }
+    .abstract { background: #f3e5f5; border: 1px solid #e1bee7; padding: 20px; border-radius: 8px; margin-bottom: 30px; color: #555; font-size: 15px; line-height: 1.8; }
+    .abstract::before { content: '📝 摘要'; display: block; color: #7E57C2; font-weight: bold; margin-bottom: 10px; }
+    .section { margin: 30px 0; }
+    .section h2 { font-size: 20px; color: #333; margin-bottom: 15px; padding-bottom: 10px; border-bottom: 2px solid #f0f0f0; }
+    .section ul { margin: 15px 0; padding-left: 24px; }
+    .section li { margin-bottom: 10px; }
+    .footer { margin-top: 40px; padding-top: 20px; border-top: 2px solid #f0f0f0; color: #999; font-size: 14px; }
+    @media (max-width: 600px) { .container { padding: 20px; } .cover h1 { font-size: 26px; margin: 20px; } .info-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="cover">
+      <div class="cover-tag">💡 选题 C（常青）</div>
+      <h1>Claude vs ChatGPT<br>2026 年 3 月实测对比</h1>
+      <div class="cover-line"></div>
+      <p>10 个场景深度测试，结果意外</p>
+    </div>
+
+    <div class="info-card">
+      <h3>📊 选题信息</h3>
+      <div class="info-grid">
+        <div class="info-item"><span class="info-label">类型:</span><span>工具对比</span></div>
+        <div class="info-item"><span class="info-label">热度:</span><span>常青内容</span></div>
+        <div class="info-item"><span class="info-label">目标读者:</span><span>所有人</span></div>
+        <div class="info-item"><span class="info-label">字数:</span><span>约 2500 字</span></div>
+        <div class="info-item"><span class="info-label">标签:</span><span>#Claude #ChatGPT #对比</span></div>
+        <div class="info-item"><span class="info-label">预计阅读:</span><span>6-8 分钟</span></div>
+      </div>
+    </div>
+
+    <div class="abstract">
+      2026 年了，Claude 和 ChatGPT 哪个更强？我用 10 个真实场景深度测试：写作、编程、分析、创意...结果有惊喜。不吹不黑，数据说话。
+    </div>
+
+    <div class="section">
+      <h2>📋 内容大纲</h2>
+      <ul>
+        <li><strong>测试环境</strong>：Claude Pro vs ChatGPT Plus，同样 prompt</li>
+        <li><strong>10 个测试场景</strong>：
+          <ol>
+            <li>技术文档写作</li>
+            <li>代码生成（Python）</li>
+            <li>数据分析</li>
+            <li>创意写作</li>
+            <li>逻辑推理</li>
+            <li>多轮对话</li>
+            <li>长文本理解</li>
+            <li>图像理解（如有）</li>
+            <li>中文理解</li>
+            <li>任务执行</li>
+          </ol>
+        </li>
+        <li><strong>评分维度</strong>：准确性、速度、易用性、性价比</li>
+        <li><strong>测试结果</strong>：每个场景的胜出者</li>
+        <li><strong>购买建议</strong>：谁该选 Claude，谁该选 ChatGPT</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>🎯 核心价值</h2>
+      <ul>
+        <li><strong>常青内容</strong>：长期有流量，不担心过时</li>
+        <li><strong>对比结构</strong>：天然吸引点击</li>
+        <li><strong>实测数据</strong>：不是云评测，有真实测试</li>
+        <li><strong>购买建议</strong>：帮助读者做决策</li>
+      </ul>
+    </div>
+
+    <div class="footer">
+      <p>📌 这是 AI 实战 Lab 的工具对比系列</p>
+      <p>定位：只测真的，不接广</p>
+    </div>
+  </div>
+</body>
+</html>

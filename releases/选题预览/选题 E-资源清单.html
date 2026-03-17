@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>选题 E - 资源清单</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', sans-serif; line-height: 1.75; color: #333; background: #f5f5f5; padding: 20px; }
+    .container { max-width: 750px; margin: 0 auto; background: #fff; padding: 40px; border-radius: 12px; box-shadow: 0 2px 12px rgba(0,0,0,0.08); }
+    .cover { width: 100%; height: 383px; background: linear-gradient(135deg, #EC407A 0%, #D81B60 100%); border-radius: 8px; display: flex; flex-direction: column; justify-content: center; align-items: center; margin-bottom: 30px; position: relative; }
+    .cover-tag { position: absolute; top: 20px; left: 20px; color: rgba(255,255,255,0.7); font-size: 14px; }
+    .cover h1 { color: #fff; font-size: 36px; font-weight: bold; text-align: center; line-height: 1.3; margin: 20px 40px; }
+    .cover-line { width: 200px; height: 3px; background: rgba(255,255,255,0.5); margin: 15px 0; }
+    .cover p { color: rgba(255,255,255,0.9); font-size: 18px; }
+    .badge { display: inline-block; padding: 6px 16px; border-radius: 20px; font-size: 13px; margin: 5px; }
+    .badge-pink { background: #EC407A; color: #fff; }
+    .badge-purple { background: #AB47BC; color: #fff; }
+    .info-card { background: #f8f9fa; border-left: 4px solid #EC407A; padding: 20px; margin-bottom: 30px; border-radius: 4px; }
+    .info-card h3 { color: #EC407A; margin-bottom: 15px; font-size: 16px; }
+    .info-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    .info-item { font-size: 14px; }
+    .info-label { color: #666; margin-right: 8px; }
+    .abstract { background: #fce4ec; border: 1px solid #f8bbd9; padding: 20px; border-radius: 8px; margin-bottom: 30px; color: #555; font-size: 15px; line-height: 1.8; }
+    .abstract::before { content: '📝 摘要'; display: block; color: #EC407A; font-weight: bold; margin-bottom: 10px; }
+    .section { margin: 30px 0; }
+    .section h2 { font-size: 20px; color: #333; margin-bottom: 15px; padding-bottom: 10px; border-bottom: 2px solid #f0f0f0; }
+    .section ul { margin: 15px 0; padding-left: 24px; }
+    .section li { margin-bottom: 10px; }
+    .resource-box { background: #f8bbd9; padding: 15px; border-radius: 8px; margin: 15px 0; }
+    .resource-box strong { color: #D81B60; }
+    .footer { margin-top: 40px; padding-top: 20px; border-top: 2px solid #f0f0f0; color: #999; font-size: 14px; }
+    @media (max-width: 600px) { .container { padding: 20px; } .cover h1 { font-size: 24px; margin: 20px; } .info-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="cover">
+      <div class="cover-tag">AI 实战 Lab · 选题 E</div>
+      <h1>15 个免费 AI 工具<br>学生党也能用</h1>
+      <div class="cover-line"></div>
+      <p>零成本入门 · 收藏必备</p>
+    </div>
+
+    <div class="info-card">
+      <h3>📊 选题信息</h3>
+      <div class="info-grid">
+        <div class="info-item"><span class="info-label">类型:</span><span>资源清单</span></div>
+        <div class="info-item"><span class="info-label">目标读者:</span><span>新手/学生</span></div>
+        <div class="info-item"><span class="info-label">难度:</span><span>⭐ 超简单</span></div>
+        <div class="info-item"><span class="info-label">字数:</span><span>约 1000 字</span></div>
+        <div class="info-item"><span class="info-label">标签:</span><span>#资源 #免费工具</span></div>
+        <div class="info-item"><span class="info-label">预计阅读:</span><span>2 分钟</span></div>
+      </div>
+      <div style="margin-top: 15px;">
+        <span class="badge badge-pink">易收藏</span>
+        <span class="badge badge-purple">高传播</span>
+      </div>
+    </div>
+
+    <div class="abstract">
+      想学 AI 但预算有限？这 15 个免费工具够你入门了。写作、绘图、编程、办公全覆盖，每个都亲测可用。收藏这一篇就够了。
+    </div>
+
+    <div class="section">
+      <h2>📋 内容大纲</h2>
+      <ul>
+        <li><strong>写作类（4 个）</strong>：
+          <div class="resource-box">
+            通义千问、Kimi、文心一言、Notion AI（免费版）
+          </div>
+        </li>
+        <li><strong>绘图类（4 个）</strong>：
+          <div class="resource-box">
+            通义万相、文心一格、LiblibAI、SeaArt（每日免费额度）
+          </div>
+        </li>
+        <li><strong>编程类（3 个）</strong>：
+          <div class="resource-box">
+            Codeium、Cursor（免费版）、GitHub Copilot（学生免费）
+          </div>
+        </li>
+        <li><strong>办公类（4 个）</strong>：
+          <div class="resource-box">
+            WPS AI（免费版）、Gamma、Tome、Beautiful.ai（试用）
+          </div>
+        </li>
+        <li><strong>使用建议</strong>：新手从哪里开始、如何组合使用</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>🎯 核心价值</h2>
+      <ul>
+        <li>零成本入门，降低门槛</li>
+        <li>分类清晰，快速查找</li>
+        <li>每个工具都有简短说明和使用场景</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>💬 互动设计</h2>
+      <p><strong>文末问题</strong>：你还知道哪些好用的免费 AI 工具？留言补充，一起完善这份清单</p>
+    </div>
+
+    <div class="section">
+      <h2>📌 传播点</h2>
+      <ul>
+        <li>标题吸引学生党和预算有限人群</li>
+        <li>清单体容易收藏</li>
+        <li>评论区可形成资源互助</li>
+      </ul>
+    </div>
+
+    <div class="footer">
+      <p>📌 这是 AI 实战 Lab 的资源清单系列</p>
+      <p>定位：只推荐亲测可用的，不接广</p>
+    </div>
+  </div>
+</body>
+</html>

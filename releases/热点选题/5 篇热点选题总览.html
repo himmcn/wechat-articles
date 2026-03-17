@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>5 篇热点选题总览 - AI 实战 Lab</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', sans-serif; line-height: 1.75; color: #333; background: #f5f5f5; padding: 20px; }
+    .container { max-width: 900px; margin: 0 auto; background: #fff; padding: 40px; border-radius: 12px; box-shadow: 0 2px 12px rgba(0,0,0,0.08); }
+    h1 { font-size: 28px; color: #333; margin-bottom: 10px; }
+    .subtitle { color: #666; font-size: 16px; margin-bottom: 30px; }
+    .notice { background: #ffebee; padding: 20px; border-radius: 8px; margin-bottom: 30px; border-left: 4px solid #F44336; }
+    .notice strong { color: #C62828; }
+    .intro { background: #e3f2fd; padding: 20px; border-radius: 8px; margin-bottom: 30px; border-left: 4px solid #1E88E5; }
+    .card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; margin-bottom: 30px; }
+    .card { border: 2px solid #e0e0e0; border-radius: 12px; padding: 20px; transition: all 0.3s; cursor: pointer; text-decoration: none; color: inherit; display: block; position: relative; overflow: hidden; }
+    .card:hover { border-color: #1E88E5; transform: translateY(-2px); box-shadow: 0 4px 12px rgba(30,136,229,0.15); }
+    .card-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px; }
+    .card-badge { padding: 4px 12px; border-radius: 12px; font-size: 12px; font-weight: bold; color: #fff; }
+    .badge-a { background: #76B900; }
+    .badge-b { background: #10A37F; }
+    .badge-c { background: #667eea; }
+    .badge-d { background: #FFB300; }
+    .badge-e { background: #1E88E5; }
+    .hot-tag { position: absolute; top: 10px; right: 10px; background: #FF5722; color: #fff; padding: 4px 10px; border-radius: 10px; font-size: 11px; font-weight: bold; }
+    .card-title { font-size: 17px; font-weight: bold; margin-bottom: 10px; color: #333; line-height: 1.4; }
+    .card-desc { font-size: 14px; color: #666; margin-bottom: 15px; line-height: 1.6; }
+    .card-meta { display: flex; gap: 15px; flex-wrap: wrap; }
+    .meta-item { font-size: 13px; color: #999; }
+    .meta-item strong { color: #666; }
+    .comparison-table { width: 100%; border-collapse: collapse; margin: 30px 0; font-size: 14px; }
+    .comparison-table th { background: #f5f5f5; padding: 12px; text-align: left; font-weight: 600; border: 1px solid #e0e0e0; }
+    .comparison-table td { padding: 12px; border: 1px solid #e0e0e0; }
+    .comparison-table tr:nth-child(even) { background: #fafafa; }
+    .stars { color: #FFB300; }
+    .recommendation { background: #fff3e0; padding: 20px; border-radius: 8px; margin: 30px 0; border-left: 4px solid #FF9800; }
+    .recommendation h3 { color: #F57C00; margin-bottom: 15px; }
+    .recommendation ul { margin: 15px 0; padding-left: 24px; }
+    .recommendation li { margin-bottom: 10px; }
+    .timeline { background: #f3e5f5; padding: 20px; border-radius: 8px; margin: 30px 0; border-left: 4px solid #9C27B0; }
+    .timeline h3 { color: #7B1FA2; margin-bottom: 15px; }
+    .timeline ol { margin-left: 20px; line-height: 2.2; }
+    .timeline strong { color: #4A148C; }
+    .footer { margin-top: 40px; padding-top: 20px; border-top: 2px solid #f0f0f0; color: #999; font-size: 14px; text-align: center; }
+    @media (max-width: 600px) { .container { padding: 20px; } .card-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>🔥 5 篇热点选题预览</h1>
+    <p class="subtitle">AI 实战 Lab · 基于真实热点重新策划</p>
+
+    <div class="notice">
+      <strong>📌 重要说明：</strong>
+      <ul style="margin: 10px 0 0 20px;">
+        <li>本次选题基于<strong>真实 AI 热点</strong>（Nvidia GTC 2026、OpenAI 裁员等）</li>
+        <li>热点来源：The Verge、WSJ、Hacker News 等权威渠道</li>
+        <li><strong>A/B 为 24h 热点</strong>，建议优先发布</li>
+        <li>C/D/E 为常青内容，可长期引流</li>
+      </ul>
+    </div>
+
+    <div class="intro">
+      <strong>💡 策划思路：</strong>
+      <ul style="margin: 10px 0 0 20px;">
+        <li><strong>蹭热点 + 专业</strong>：追热点但不失专业定位</li>
+        <li><strong>时效 + 常青</strong>：热点引流，常青内容沉淀</li>
+        <li><strong>对比 + 教程</strong>：对比类易传播，教程类实用</li>
+      </ul>
+    </div>
+
+    <!-- 选题卡片 -->
+    <div class="card-grid">
+      <a href="选题 A-NemoClaw 热点.html" class="card" target="_blank">
+        <div class="hot-tag">🔥 24h 热点</div>
+        <div class="card-header">
+          <span class="card-badge badge-a">选题 A</span>
+          <span class="stars">🔥 S 级热点</span>
+        </div>
+        <div class="card-title">Nvidia 发布 NemoClaw<br>企业级 OpenClaw 来了</div>
+        <div class="card-desc">GTC 2026 重大发布，详解 NemoClaw 技术亮点、与 OpenClaw 区别、企业用户该怎么选。</div>
+        <div class="card-meta">
+          <span class="meta-item"><strong>类型:</strong> 技术解读</span>
+          <span class="meta-item"><strong>字数:</strong> 1800</span>
+          <span class="meta-item"><strong>时效:</strong> 48h</span>
+        </div>
+      </a>
+
+      <a href="选题 B-OpenAI 裁员.html" class="card" target="_blank">
+        <div class="hot-tag">🔥 行业大事件</div>
+        <div class="card-header">
+          <span class="card-badge badge-b">选题 B</span>
+          <span class="stars">🔥 A+ 级热点</span>
+        </div>
+        <div class="card-title">OpenAI 砍掉多个项目<br>AI 公司开始聚焦变现了</div>
+        <div class="card-desc">放弃 Sora/Atlas，专注代码和企业服务。背后信号是什么？从业者该怎么办？</div>
+        <div class="card-meta">
+          <span class="meta-item"><strong>类型:</strong> 行业分析</span>
+          <span class="meta-item"><strong>字数:</strong> 2000</span>
+          <span class="meta-item"><strong>时效:</strong> 48h</span>
+        </div>
+      </a>
+
+      <a href="选题 C-Claude 对比.html" class="card" target="_blank">
+        <div class="card-header">
+          <span class="card-badge badge-c">选题 C</span>
+          <span class="stars">⭐ 常青内容</span>
+        </div>
+        <div class="card-title">Claude vs ChatGPT<br>2026 年 3 月实测对比</div>
+        <div class="card-desc">10 个场景深度测试，不吹不黑数据说话。谁更值得买？看完就知道。</div>
+        <div class="card-meta">
+          <span class="meta-item"><strong>类型:</strong> 工具对比</span>
+          <span class="meta-item"><strong>字数:</strong> 2500</span>
+          <span class="meta-item"><strong>时效:</strong> 常青</span>
+        </div>
+      </a>
+
+      <a href="选题 D-AI 变现.html" class="card" target="_blank">
+        <div class="card-header">
+          <span class="card-badge badge-d">选题 D</span>
+          <span class="stars">⭐ 常青 + 热点</span>
+        </div>
+        <div class="card-title">AI 变现的 5 个靠谱路径<br>2026 年亲测有效</div>
+        <div class="card-desc">结合 OpenAI 裁员新闻，讲普通人怎么用 AI 赚钱。不画饼，只讲能落地的。</div>
+        <div class="card-meta">
+          <span class="meta-item"><strong>类型:</strong> 变现指南</span>
+          <span class="meta-item"><strong>字数:</strong> 2200</span>
+          <span class="meta-item"><strong>时效:</strong> 常青</span>
+        </div>
+      </a>
+
+      <a href="选题 E-工作流教程.html" class="card" target="_blank">
+        <div class="card-header">
+          <span class="card-badge badge-e">选题 E</span>
+          <span class="stars">⭐ 常青内容</span>
+        </div>
+        <div class="card-title">30 分钟搭建你的第一个<br>AI 自动化工作流</div>
+        <div class="card-desc">手把手教学，从零搭建「自动整理邮件 + 生成日报」工作流，代码全开源。</div>
+        <div class="card-meta">
+          <span class="meta-item"><strong>类型:</strong> 实战教程</span>
+          <span class="meta-item"><strong>字数:</strong> 2000</span>
+          <span class="meta-item"><strong>时效:</strong> 常青</span>
+        </div>
+      </a>
+    </div>
+
+    <!-- 对比表格 -->
+    <h2 style="margin: 30px 0 20px;">📊 快速对比</h2>
+    <table class="comparison-table">
+      <thead>
+        <tr>
+          <th>选题</th>
+          <th>类型</th>
+          <th>热度</th>
+          <th>字数</th>
+          <th>传播性</th>
+          <th>实用性</th>
+          <th>时效性</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>A NemoClaw</strong></td>
+          <td>技术解读</td>
+          <td><span class="stars">🔥🔥🔥</span></td>
+          <td>1800</td>
+          <td><span class="stars">⭐⭐⭐⭐</span></td>
+          <td><span class="stars">⭐⭐⭐⭐</span></td>
+          <td><span class="stars">🔥 48h</span></td>
+        </tr>
+        <tr>
+          <td><strong>B OpenAI 裁员</strong></td>
+          <td>行业分析</td>
+          <td><span class="stars">🔥🔥🔥</span></td>
+          <td>2000</td>
+          <td><span class="stars">⭐⭐⭐⭐⭐</span></td>
+          <td><span class="stars">⭐⭐⭐⭐</span></td>
+          <td><span class="stars">🔥 48h</span></td>
+        </tr>
+        <tr>
+          <td><strong>C Claude 对比</strong></td>
+          <td>工具对比</td>
+          <td><span class="stars">⭐⭐⭐</span></td>
+          <td>2500</td>
+          <td><span class="stars">⭐⭐⭐⭐⭐</span></td>
+          <td><span class="stars">⭐⭐⭐⭐⭐</span></td>
+          <td><span class="stars">♾️ 常青</span></td>
+        </tr>
+        <tr>
+          <td><strong>D AI 变现</strong></td>
+          <td>变现指南</td>
+          <td><span class="stars">⭐⭐⭐⭐</span></td>
+          <td>2200</td>
+          <td><span class="stars">⭐⭐⭐⭐⭐</span></td>
+          <td><span class="stars">⭐⭐⭐⭐⭐</span></td>
+          <td><span class="stars">♾️ 常青</span></td>
+        </tr>
+        <tr>
+          <td><strong>E 工作流教程</strong></td>
+          <td>实战教程</td>
+          <td><span class="stars">⭐⭐⭐</span></td>
+          <td>2000</td>
+          <td><span class="stars">⭐⭐⭐⭐</span></td>
+          <td><span class="stars">⭐⭐⭐⭐⭐</span></td>
+          <td><span class="stars">♾️ 常青</span></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- 推荐建议 -->
+    <div class="recommendation">
+      <h3>💡 推荐策略</h3>
+      <p><strong>🏆 首选：选题 A（NemoClaw 热点）</strong></p>
+      <ul>
+        <li><strong>理由 1:</strong> 24h 内热点，流量红利期</li>
+        <li><strong>理由 2:</strong> 与公众号定位高度相关（OpenClaw 实战）</li>
+        <li><strong>理由 3:</strong> 技术解读有门槛，建立专业形象</li>
+        <li><strong>理由 4:</strong> Nvidia 背书，话题度高</li>
+      </ul>
+      
+      <p style="margin-top: 20px;"><strong>🥈 次选：选题 D（AI 变现）</strong></p>
+      <ul>
+        <li><strong>理由:</strong> 结合 OpenAI 裁员热点 + 永恒变现话题，易传播</li>
+      </ul>
+      
+      <p style="margin-top: 20px;"><strong>🥉 备选：选题 C（Claude 对比）</strong></p>
+      <ul>
+        <li><strong>理由:</strong> 常青内容，长期引流，对比结构天然吸引点击</li>
+      </ul>
+    </div>
+
+    <!-- 发布顺序建议 -->
+    <div class="timeline">
+      <h3>📅 建议发布节奏</h3>
+      <ol>
+        <li><strong>今天（Day 2）:</strong> <span class="hot-tag" style="display:inline;">🔥 热点</span> <strong>选题 A - NemoClaw</strong>（抢占热点流量）</li>
+        <li><strong>明天（Day 3）:</strong> <span class="hot-tag" style="display:inline;">⭐ 常青</span> <strong>选题 D - AI 变现</strong>（承接热点，提供价值）</li>
+        <li><strong>Day 4:</strong> <span class="hot-tag" style="display:inline;">⭐ 常青</span> <strong>选题 C - Claude 对比</strong>（建立专业度）</li>
+        <li><strong>Day 5:</strong> <span class="hot-tag" style="display:inline;">⭐ 常青</span> <strong>选题 E - 工作流教程</strong>（实用内容沉淀）</li>
+        <li><strong>Day 6:</strong> <span class="hot-tag" style="display:inline;">🔥 热点</span> <strong>选题 B - OpenAI 裁员分析</strong>（行业深度）</li>
+      </ol>
+    </div>
+
+    <div class="footer">
+      <p>📌 点击任意卡片查看详细预览</p>
+      <p>选定后告诉我编号（A/B/C/D/E），我立即开始写作</p>
+      <p style="margin-top: 15px;"><strong>⏰ 紧急提示：</strong> 选题 A/B 为 24h 热点，建议今天内发布</p>
+    </div>
+  </div>
+</body>
+</html>

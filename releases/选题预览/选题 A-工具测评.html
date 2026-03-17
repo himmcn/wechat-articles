@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>选题 A - 工具测评</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', sans-serif; line-height: 1.75; color: #333; background: #f5f5f5; padding: 20px; }
+    .container { max-width: 750px; margin: 0 auto; background: #fff; padding: 40px; border-radius: 12px; box-shadow: 0 2px 12px rgba(0,0,0,0.08); }
+    .cover { width: 100%; height: 383px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border-radius: 8px; display: flex; flex-direction: column; justify-content: center; align-items: center; margin-bottom: 30px; position: relative; }
+    .cover-tag { position: absolute; top: 20px; left: 20px; color: rgba(255,255,255,0.7); font-size: 14px; }
+    .cover h1 { color: #fff; font-size: 36px; font-weight: bold; text-align: center; line-height: 1.3; margin: 20px 40px; }
+    .cover-line { width: 200px; height: 3px; background: rgba(255,255,255,0.5); margin: 15px 0; }
+    .cover p { color: rgba(255,255,255,0.9); font-size: 18px; }
+    .badge { display: inline-block; padding: 6px 16px; border-radius: 20px; font-size: 13px; margin: 5px; }
+    .badge-purple { background: #667eea; color: #fff; }
+    .badge-orange { background: #FF7043; color: #fff; }
+    .info-card { background: #f8f9fa; border-left: 4px solid #667eea; padding: 20px; margin-bottom: 30px; border-radius: 4px; }
+    .info-card h3 { color: #667eea; margin-bottom: 15px; font-size: 16px; }
+    .info-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    .info-item { font-size: 14px; }
+    .info-label { color: #666; margin-right: 8px; }
+    .abstract { background: #f0f7ff; border: 1px solid #d0e3ff; padding: 20px; border-radius: 8px; margin-bottom: 30px; color: #555; font-size: 15px; line-height: 1.8; }
+    .abstract::before { content: '📝 摘要'; display: block; color: #667eea; font-weight: bold; margin-bottom: 10px; }
+    .section { margin: 30px 0; }
+    .section h2 { font-size: 20px; color: #333; margin-bottom: 15px; padding-bottom: 10px; border-bottom: 2px solid #f0f0f0; }
+    .section ul { margin: 15px 0; padding-left: 24px; }
+    .section li { margin-bottom: 10px; }
+    .highlight { background: #fff3cd; padding: 2px 8px; border-radius: 4px; }
+    .footer { margin-top: 40px; padding-top: 20px; border-top: 2px solid #f0f0f0; color: #999; font-size: 14px; }
+    @media (max-width: 600px) { .container { padding: 20px; } .cover h1 { font-size: 24px; margin: 20px; } .info-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="cover">
+      <div class="cover-tag">AI 实战 Lab · 选题 A</div>
+      <h1>试了 10 个 AI 写作工具<br>这 3 个真香</h1>
+      <div class="cover-line"></div>
+      <p>新手避坑指南 · 亲测有效</p>
+    </div>
+
+    <div class="info-card">
+      <h3>📊 选题信息</h3>
+      <div class="info-grid">
+        <div class="info-item"><span class="info-label">类型:</span><span>工具测评</span></div>
+        <div class="info-item"><span class="info-label">目标读者:</span><span>AI 新手</span></div>
+        <div class="info-item"><span class="info-label">难度:</span><span>⭐⭐ 简单</span></div>
+        <div class="info-item"><span class="info-label">字数:</span><span>约 1200 字</span></div>
+        <div class="info-item"><span class="info-label">标签:</span><span>#工具测评 #写作工具</span></div>
+        <div class="info-item"><span class="info-label">预计阅读:</span><span>2-3 分钟</span></div>
+      </div>
+      <div style="margin-top: 15px;">
+        <span class="badge badge-purple">新手友好</span>
+        <span class="badge badge-orange">实用干货</span>
+      </div>
+    </div>
+
+    <div class="abstract">
+      市面 AI 写作工具太多，不知道选哪个？我花了 1 周时间，试了 10 个主流工具，从价格、功能、易用性三个维度对比，最后只推荐这 3 个。不接广，纯分享。
+    </div>
+
+    <div class="section">
+      <h2>📋 内容大纲</h2>
+      <ul>
+        <li><strong>测评工具清单</strong>：Notion AI、Jasper、Copy.ai、Writesonic、Grammarly、秘塔写作猫、Effie、语雀 AI、WPS AI、通义千问</li>
+        <li><strong>测评维度</strong>：价格、中文支持、易用性、输出质量、特色功能</li>
+        <li><strong>推荐 Top 3</strong>：
+          <ul>
+            <li>性价比之选：通义千问（免费，中文好）</li>
+            <li>专业写作：秘塔写作猫（学术/公文强）</li>
+            <li>效率工具：Notion AI（整合工作流）</li>
+          </ul>
+        </li>
+        <li><strong>避坑指南</strong>：哪些功能别买单、哪些场景不适合用 AI</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>🎯 核心价值</h2>
+      <ul>
+        <li>帮新手快速选到合适的工具，避免踩坑</li>
+        <li>真实对比，不吹不黑</li>
+        <li>给出具体使用场景建议</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>💬 互动设计</h2>
+      <p><strong>文末问题</strong>：你在用哪个 AI 写作工具？有什么想吐槽的？</p>
+    </div>
+
+    <div class="footer">
+      <p>📌 这是 AI 实战 Lab 的工具测评系列第 1 篇</p>
+      <p>后续会有：AI 绘图工具测评 / AI 视频工具测评 / AI 编程工具测评</p>
+    </div>
+  </div>
+</body>
+</html>

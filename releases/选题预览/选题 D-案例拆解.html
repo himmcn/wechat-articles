@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>选题 D - 案例拆解</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', sans-serif; line-height: 1.75; color: #333; background: #f5f5f5; padding: 20px; }
+    .container { max-width: 750px; margin: 0 auto; background: #fff; padding: 40px; border-radius: 12px; box-shadow: 0 2px 12px rgba(0,0,0,0.08); }
+    .cover { width: 100%; height: 383px; background: linear-gradient(135deg, #2E7D32 0%, #1B5E20 100%); border-radius: 8px; display: flex; flex-direction: column; justify-content: center; align-items: center; margin-bottom: 30px; position: relative; }
+    .cover-tag { position: absolute; top: 20px; left: 20px; color: rgba(255,255,255,0.7); font-size: 14px; }
+    .cover h1 { color: #fff; font-size: 36px; font-weight: bold; text-align: center; line-height: 1.3; margin: 20px 40px; }
+    .cover-line { width: 200px; height: 3px; background: rgba(255,255,255,0.5); margin: 15px 0; }
+    .cover p { color: rgba(255,255,255,0.9); font-size: 18px; }
+    .badge { display: inline-block; padding: 6px 16px; border-radius: 20px; font-size: 13px; margin: 5px; }
+    .badge-green { background: #2E7D32; color: #fff; }
+    .badge-yellow { background: #F9A825; color: #fff; }
+    .info-card { background: #f8f9fa; border-left: 4px solid #2E7D32; padding: 20px; margin-bottom: 30px; border-radius: 4px; }
+    .info-card h3 { color: #2E7D32; margin-bottom: 15px; font-size: 16px; }
+    .info-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    .info-item { font-size: 14px; }
+    .info-label { color: #666; margin-right: 8px; }
+    .abstract { background: #e8f5e9; border: 1px solid #c8e6c9; padding: 20px; border-radius: 8px; margin-bottom: 30px; color: #555; font-size: 15px; line-height: 1.8; }
+    .abstract::before { content: '📝 摘要'; display: block; color: #2E7D32; font-weight: bold; margin-bottom: 10px; }
+    .section { margin: 30px 0; }
+    .section h2 { font-size: 20px; color: #333; margin-bottom: 15px; padding-bottom: 10px; border-bottom: 2px solid #f0f0f0; }
+    .section ul { margin: 15px 0; padding-left: 24px; }
+    .section li { margin-bottom: 10px; }
+    .data-box { background: #f1f8e9; padding: 15px; border-radius: 8px; margin: 15px 0; }
+    .data-box strong { color: #2E7D32; }
+    .footer { margin-top: 40px; padding-top: 20px; border-top: 2px solid #f0f0f0; color: #999; font-size: 14px; }
+    @media (max-width: 600px) { .container { padding: 20px; } .cover h1 { font-size: 24px; margin: 20px; } .info-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="cover">
+      <div class="cover-tag">AI 实战 Lab · 选题 D</div>
+      <h1>拆解一个 AI 变现案例<br>他靠这个月入 3 万</h1>
+      <div class="cover-line"></div>
+      <p>真实案例 · 可复制路径</p>
+    </div>
+
+    <div class="info-card">
+      <h3>📊 选题信息</h3>
+      <div class="info-grid">
+        <div class="info-item"><span class="info-label">类型:</span><span>案例拆解</span></div>
+        <div class="info-item"><span class="info-label">目标读者:</span><span>进阶用户</span></div>
+        <div class="info-item"><span class="info-label">难度:</span><span>⭐⭐⭐⭐ 较难</span></div>
+        <div class="info-item"><span class="info-label">字数:</span><span>约 2000 字</span></div>
+        <div class="info-item"><span class="info-label">标签:</span><span>#案例 #AI 变现</span></div>
+        <div class="info-item"><span class="info-label">预计阅读:</span><span>5-6 分钟</span></div>
+      </div>
+      <div style="margin-top: 15px;">
+        <span class="badge badge-green">深度拆解</span>
+        <span class="badge badge-yellow">高价值</span>
+      </div>
+    </div>
+
+    <div class="abstract">
+      朋友用 AI 做跨境电商文案，从 0 到月入 3 万，只用了 3 个月。我跟他聊了 2 小时，把整个流程、工具、成本、风险都问清楚了。这篇文章全部拆解给你。
+    </div>
+
+    <div class="section">
+      <h2>📋 内容大纲</h2>
+      <ul>
+        <li><strong>案例背景</strong>：90 后，无技术背景，之前做传统电商运营</li>
+        <li><strong>业务模式</strong>：
+          <div class="data-box">
+            <strong>服务内容</strong>：为跨境电商卖家撰写产品描述、广告文案、邮件营销内容<br>
+            <strong>收费模式</strong>：按字数计费（$0.05/字）或包月（$500-2000/月）<br>
+            <strong>客户来源</strong>：Upwork、Fiverr、Facebook 群组
+          </div>
+        </li>
+        <li><strong>工作流程</strong>：
+          <ul>
+            <li>Step 1: 接收客户需求（产品链接 + 要求）</li>
+            <li>Step 2: 用 AI 生成初稿（Claude + 自定义 prompt）</li>
+            <li>Step 3: 人工润色（15-30 分钟/篇）</li>
+            <li>Step 4: 交付 + 修改</li>
+          </ul>
+        </li>
+        <li><strong>成本分析</strong>：
+          <div class="data-box">
+            <strong>时间投入</strong>：每天 3-4 小时<br>
+            <strong>工具成本</strong>：Claude Pro $20/月<br>
+            <strong>月收入</strong>：稳定后 2-4 万
+          </div>
+        </li>
+        <li><strong>可复制性分析</strong>：门槛、竞争、风险</li>
+        <li><strong>行动建议</strong>：如果你想做，从哪里开始</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>🎯 核心价值</h2>
+      <ul>
+        <li>真实案例，不是画饼</li>
+        <li>详细拆解，可复制</li>
+        <li>不回避风险和难点</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>💬 互动设计</h2>
+      <p><strong>文末问题</strong>：你觉得这个模式在国内可行吗？有什么顾虑？留言讨论</p>
+    </div>
+
+    <div class="footer">
+      <p>📌 这是 AI 实战 Lab 的案例拆体系列</p>
+      <p>定位：只拆解真实案例，不编造成功学</p>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>热点选题 B - OpenAI 裁员</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', sans-serif; line-height: 1.75; color: #333; background: #f5f5f5; padding: 20px; }
+    .container { max-width: 750px; margin: 0 auto; background: #fff; padding: 40px; border-radius: 12px; box-shadow: 0 2px 12px rgba(0,0,0,0.08); }
+    .cover { width: 100%; height: 383px; background: linear-gradient(135deg, #10A37F 0%, #0D8B6C 100%); border-radius: 8px; display: flex; flex-direction: column; justify-content: center; align-items: center; margin-bottom: 30px; position: relative; }
+    .cover-tag { position: absolute; top: 20px; left: 20px; color: rgba(255,255,255,0.9); font-size: 14px; font-weight: bold; background: rgba(0,0,0,0.3); padding: 6px 12px; border-radius: 20px; }
+    .cover h1 { color: #fff; font-size: 38px; font-weight: bold; text-align: center; line-height: 1.3; margin: 20px 40px; text-shadow: 2px 2px 4px rgba(0,0,0,0.3); }
+    .cover-line { width: 250px; height: 4px; background: rgba(255,255,255,0.8); margin: 15px 0; border-radius: 2px; }
+    .cover p { color: rgba(255,255,255,0.95); font-size: 18px; font-weight: 500; }
+    .hot-badge { position: absolute; top: 20px; right: 20px; background: #FF5722; color: #fff; padding: 6px 16px; border-radius: 20px; font-weight: bold; font-size: 13px; }
+    .info-card { background: #f8f9fa; border-left: 4px solid #10A37F; padding: 20px; margin-bottom: 30px; border-radius: 4px; }
+    .info-card h3 { color: #10A37F; margin-bottom: 15px; font-size: 16px; }
+    .info-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    .info-item { font-size: 14px; }
+    .info-label { color: #666; margin-right: 8px; }
+    .abstract { background: #e8f5e9; border: 1px solid #c8e6c9; padding: 20px; border-radius: 8px; margin-bottom: 30px; color: #555; font-size: 15px; line-height: 1.8; }
+    .abstract::before { content: '🔥 热点摘要'; display: block; color: #10A37F; font-weight: bold; margin-bottom: 10px; }
+    .section { margin: 30px 0; }
+    .section h2 { font-size: 20px; color: #333; margin-bottom: 15px; padding-bottom: 10px; border-bottom: 2px solid #f0f0f0; }
+    .section ul { margin: 15px 0; padding-left: 24px; }
+    .section li { margin-bottom: 10px; }
+    .news-box { background: #e8f5e9; padding: 15px; border-radius: 8px; margin: 15px 0; border-left: 3px solid #4CAF50; }
+    .news-box strong { color: #2E7D32; }
+    .footer { margin-top: 40px; padding-top: 20px; border-top: 2px solid #f0f0f0; color: #999; font-size: 14px; }
+    @media (max-width: 600px) { .container { padding: 20px; } .cover h1 { font-size: 26px; margin: 20px; } .info-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="cover">
+      <div class="cover-tag">💡 热点选题 B</div>
+      <div class="hot-badge">🔥 行业大事件</div>
+      <h1>OpenAI 砍掉多个项目<br>AI 公司开始聚焦变现了</h1>
+      <div class="cover-line"></div>
+      <p>放弃 Sora/Atlas，专注代码和企业服务</p>
+    </div>
+
+    <div class="info-card">
+      <h3>📊 选题信息</h3>
+      <div class="info-grid">
+        <div class="info-item"><span class="info-label">热点来源:</span><span>WSJ / OpenAI 内部</span></div>
+        <div class="info-item"><span class="info-label">发布时间:</span><span>2026-03-16</span></div>
+        <div class="info-item"><span class="info-label">热度等级:</span><span>🔥 A+ 级 (行业大事件)</span></div>
+        <div class="info-item"><span class="info-label">类型:</span><span>行业分析</span></div>
+        <div class="info-item"><span class="info-label">目标读者:</span><span>从业者/投资人</span></div>
+        <div class="info-item"><span class="info-label">字数:</span><span>约 2000 字</span></div>
+        <div class="info-item"><span class="info-label">标签:</span><span>#OpenAI #行业分析 #AI 变现</span></div>
+        <div class="info-item"><span class="info-label">预计阅读:</span><span>5-6 分钟</span></div>
+      </div>
+    </div>
+
+    <div class="abstract">
+      OpenAI CEO  Fidji Simo 告诉员工：公司将优先发展代码生成和企业服务，砍掉 Sora（深度伪造机器）、Atlas（浏览器）等项目。这释放了什么信号？AI 行业从"烧钱扩张"转向"聚焦变现"。深度分析。
+    </div>
+
+    <div class="section">
+      <h2>🔥 热点来源</h2>
+      <div class="news-box">
+        <strong>来源：</strong>Wall Street Journal / OpenAI 内部邮件<br>
+        <strong>时间：</strong>2026-03-16<br>
+        <strong>热度：</strong>Twitter 讨论 10000+ 条，各大科技媒体头条
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>📋 内容大纲</h2>
+      <ul>
+        <li><strong>事件回顾</strong>：OpenAI 砍掉哪些项目，保留哪些</li>
+        <li><strong>背后原因</strong>：
+          <ul>
+            <li>资金压力：月烧钱 X 亿美元</li>
+            <li>变现压力：投资人要求 ROI</li>
+            <li>战略调整：从"什么都做"到"聚焦核心"</li>
+          </ul>
+        </li>
+        <li><strong>行业信号</strong>：
+          <ul>
+            <li>AI 行业从"跑马圈地"到"精耕细作"</li>
+            <li>代码生成和企业服务是最快变现路径</li>
+            <li>消费级应用变现难，被优先放弃</li>
+          </ul>
+        </li>
+        <li><strong>对比分析</strong>：
+          <ul>
+            <li>Google Gemini：也在收缩</li>
+            <li>Microsoft Copilot：专注企业</li>
+            <li>Anthropic：一直聚焦企业</li>
+          </ul>
+        </li>
+        <li><strong>对从业者的启示</strong>：
+          <ul>
+            <li>选对赛道（企业服务 > 消费级）</li>
+            <li>关注变现能力</li>
+            <li>技能方向调整建议</li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>🎯 核心价值</h2>
+      <ul>
+        <li><strong>时效性</strong>：24h 内热点</li>
+        <li><strong>深度分析</strong>：不是新闻搬运，有洞察</li>
+        <li><strong>行业视角</strong>：帮助读者理解大趋势</li>
+        <li><strong>实用建议</strong>：从业者该怎么办</li>
+      </ul>
+    </div>
+
+    <div class="footer">
+      <p>📌 这是 AI 实战 Lab 的行业分析系列</p>
+      <p>定位：不追所有热点，只追有信号意义的</p>
+    </div>
+  </div>
+</body>
+</html>

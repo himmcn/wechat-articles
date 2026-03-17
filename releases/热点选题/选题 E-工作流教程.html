@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>热点选题 E - 技能教程</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', sans-serif; line-height: 1.75; color: #333; background: #f5f5f5; padding: 20px; }
+    .container { max-width: 750px; margin: 0 auto; background: #fff; padding: 40px; border-radius: 12px; box-shadow: 0 2px 12px rgba(0,0,0,0.08); }
+    .cover { width: 100%; height: 383px; background: linear-gradient(135deg, #1E88E5 0%, #1565C0 100%); border-radius: 8px; display: flex; flex-direction: column; justify-content: center; align-items: center; margin-bottom: 30px; position: relative; }
+    .cover-tag { position: absolute; top: 20px; left: 20px; color: rgba(255,255,255,0.9); font-size: 14px; font-weight: bold; background: rgba(0,0,0,0.3); padding: 6px 12px; border-radius: 20px; }
+    .cover h1 { color: #fff; font-size: 36px; font-weight: bold; text-align: center; line-height: 1.3; margin: 20px 40px; text-shadow: 2px 2px 4px rgba(0,0,0,0.3); }
+    .cover-line { width: 250px; height: 4px; background: rgba(255,255,255,0.8); margin: 15px 0; border-radius: 2px; }
+    .cover p { color: rgba(255,255,255,0.95); font-size: 18px; font-weight: 500; }
+    .info-card { background: #f8f9fa; border-left: 4px solid #1E88E5; padding: 20px; margin-bottom: 30px; border-radius: 4px; }
+    .info-card h3 { color: #1E88E5; margin-bottom: 15px; font-size: 16px; }
+    .info-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    .info-item { font-size: 14px; }
+    .info-label { color: #666; margin-right: 8px; }
+    .abstract { background: #e3f2fd; border: 1px solid #bbdefb; padding: 20px; border-radius: 8px; margin-bottom: 30px; color: #555; font-size: 15px; line-height: 1.8; }
+    .abstract::before { content: '📝 摘要'; display: block; color: #1976D2; font-weight: bold; margin-bottom: 10px; }
+    .section { margin: 30px 0; }
+    .section h2 { font-size: 20px; color: #333; margin-bottom: 15px; padding-bottom: 10px; border-bottom: 2px solid #f0f0f0; }
+    .section ul { margin: 15px 0; padding-left: 24px; }
+    .section li { margin-bottom: 10px; }
+    .footer { margin-top: 40px; padding-top: 20px; border-top: 2px solid #f0f0f0; color: #999; font-size: 14px; }
+    @media (max-width: 600px) { .container { padding: 20px; } .cover h1 { font-size: 26px; margin: 20px; } .info-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="cover">
+      <div class="cover-tag">💡 选题 E（常青）</div>
+      <h1>30 分钟搭建你的第一个<br>AI 自动化工作流</h1>
+      <div class="cover-line"></div>
+      <p>OpenClaw 实战教程 · 代码开源</p>
+    </div>
+
+    <div class="info-card">
+      <h3>📊 选题信息</h3>
+      <div class="info-grid">
+        <div class="info-item"><span class="info-label">类型:</span><span>实战教程</span></div>
+        <div class="info-item"><span class="info-label">热度:</span><span>常青内容</span></div>
+        <div class="info-item"><span class="info-label">目标读者:</span><span>开发者/效率控</span></div>
+        <div class="info-item"><span class="info-label">字数:</span><span>约 2000 字</span></div>
+        <div class="info-item"><span class="info-label">标签:</span><span>#OpenClaw #自动化 #教程</span></div>
+        <div class="info-item"><span class="info-label">预计阅读:</span><span>5-6 分钟</span></div>
+      </div>
+    </div>
+
+    <div class="abstract">
+      每天花 1 小时整理邮件写日报？试试用 AI 自动化。本文带你从零搭建一个「自动整理邮件 + 生成日报」的工作流，30 分钟完成，代码全开源。
+    </div>
+
+    <div class="section">
+      <h2>📋 内容大纲</h2>
+      <ul>
+        <li><strong>场景说明</strong>：为什么要做这个工作流</li>
+        <li><strong>准备工作</strong>：OpenClaw 安装、API 配置</li>
+        <li><strong>步骤详解</strong>：
+          <ol>
+            <li>创建技能框架（5 分钟）</li>
+            <li>配置邮件读取（10 分钟）</li>
+            <li>编写日报生成模板（10 分钟）</li>
+            <li>设置定时任务（5 分钟）</li>
+          </ol>
+        </li>
+        <li><strong>代码开源</strong>：GitHub 可下载</li>
+        <li><strong>扩展思路</strong>：还能自动化什么</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>🎯 核心价值</h2>
+      <ul>
+        <li><strong>实操性强</strong>：手把手教学，可跟做</li>
+        <li><strong>代码开源</strong>：可直接复用</li>
+        <li><strong>刚需场景</strong>：日报是普遍痛点</li>
+        <li><strong>系列开篇</strong>：后续可做更多自动化教程</li>
+      </ul>
+    </div>
+
+    <div class="footer">
+      <p>📌 这是 AI 实战 Lab 的实战教程系列</p>
+      <p>定位：只教能落地的，不画饼</p>
+    </div>
+  </div>
+</body>
+</html>

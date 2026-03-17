@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>选题 C - 观点思考</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', sans-serif; line-height: 1.75; color: #333; background: #f5f5f5; padding: 20px; }
+    .container { max-width: 750px; margin: 0 auto; background: #fff; padding: 40px; border-radius: 12px; box-shadow: 0 2px 12px rgba(0,0,0,0.08); }
+    .cover { width: 100%; height: 383px; background: linear-gradient(135deg, #FF7043 0%, #FF5722 100%); border-radius: 8px; display: flex; flex-direction: column; justify-content: center; align-items: center; margin-bottom: 30px; position: relative; }
+    .cover-tag { position: absolute; top: 20px; left: 20px; color: rgba(255,255,255,0.7); font-size: 14px; }
+    .cover h1 { color: #fff; font-size: 36px; font-weight: bold; text-align: center; line-height: 1.3; margin: 20px 40px; }
+    .cover-line { width: 200px; height: 3px; background: rgba(255,255,255,0.5); margin: 15px 0; }
+    .cover p { color: rgba(255,255,255,0.9); font-size: 18px; }
+    .badge { display: inline-block; padding: 6px 16px; border-radius: 20px; font-size: 13px; margin: 5px; }
+    .badge-orange { background: #FF7043; color: #fff; }
+    .badge-gray { background: #757575; color: #fff; }
+    .info-card { background: #f8f9fa; border-left: 4px solid #FF7043; padding: 20px; margin-bottom: 30px; border-radius: 4px; }
+    .info-card h3 { color: #FF7043; margin-bottom: 15px; font-size: 16px; }
+    .info-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    .info-item { font-size: 14px; }
+    .info-label { color: #666; margin-right: 8px; }
+    .abstract { background: #fff3e0; border: 1px solid #ffe0b2; padding: 20px; border-radius: 8px; margin-bottom: 30px; color: #555; font-size: 15px; line-height: 1.8; }
+    .abstract::before { content: '📝 摘要'; display: block; color: #FF5722; font-weight: bold; margin-bottom: 10px; }
+    .section { margin: 30px 0; }
+    .section h2 { font-size: 20px; color: #333; margin-bottom: 15px; padding-bottom: 10px; border-bottom: 2px solid #f0f0f0; }
+    .section ul { margin: 15px 0; padding-left: 24px; }
+    .section li { margin-bottom: 10px; }
+    .quote { border-left: 4px solid #FF7043; padding-left: 16px; margin: 20px 0; color: #666; background: #fff8f5; padding: 16px; border-radius: 0 4px 4px 0; }
+    .footer { margin-top: 40px; padding-top: 20px; border-top: 2px solid #f0f0f0; color: #999; font-size: 14px; }
+    @media (max-width: 600px) { .container { padding: 20px; } .cover h1 { font-size: 24px; margin: 20px; } .info-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="cover">
+      <div class="cover-tag">AI 实战 Lab · 选题 C</div>
+      <h1>别被「AI 焦虑」绑架了<br>普通人这样用就够了</h1>
+      <div class="cover-line"></div>
+      <p>冷静思考 · 回归本质</p>
+    </div>
+
+    <div class="info-card">
+      <h3>📊 选题信息</h3>
+      <div class="info-grid">
+        <div class="info-item"><span class="info-label">类型:</span><span>观点思考</span></div>
+        <div class="info-item"><span class="info-label">目标读者:</span><span>所有人</span></div>
+        <div class="info-item"><span class="info-label">难度:</span><span>⭐⭐ 简单</span></div>
+        <div class="info-item"><span class="info-label">字数:</span><span>约 1500 字</span></div>
+        <div class="info-item"><span class="info-label">标签:</span><span>#观点 #AI 焦虑</span></div>
+        <div class="info-item"><span class="info-label">预计阅读:</span><span>3-4 分钟</span></div>
+      </div>
+      <div style="margin-top: 15px;">
+        <span class="badge badge-orange">引发思考</span>
+        <span class="badge badge-gray">易传播</span>
+      </div>
+    </div>
+
+    <div class="abstract">
+      每天都是"AI 要取代人类"的消息，真的需要这么焦虑吗？作为一个普通用户，我想说：别被营销号带节奏。AI 就是工具，用得好就行，不用也行。
+    </div>
+
+    <div class="section">
+      <h2>📋 内容大纲</h2>
+      <ul>
+        <li><strong>现象观察</strong>：朋友圈/公众号里的 AI 焦虑长什么样</li>
+        <li><strong>我的经历</strong>：从"必须学"到"按需学"的心态转变</li>
+        <li><strong>核心观点</strong>：
+          <ul>
+            <li>AI 不会取代所有人，但会取代不会用 AI 的人（老生常谈但是真的）</li>
+            <li>80% 的人只需要掌握 20% 的 AI 功能</li>
+            <li>先解决具体问题，再谈"系统化学习"</li>
+          </ul>
+        </li>
+        <li><strong>实用建议</strong>：普通人学 AI 的 3 个原则</li>
+        <li><strong>总结</strong>：工具为人服务，不是人为工具焦虑</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>🎯 核心价值</h2>
+      <ul>
+        <li>缓解焦虑，回归理性</li>
+        <li>给出可执行的建议，不是空谈</li>
+        <li>观点鲜明，容易引发共鸣和转发</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>💬 金句预埋</h2>
+      <div class="quote">
+        "AI 就是工具，用得好就行，不用也行。"<br><br>
+        "先解决具体问题，再谈系统化学习。"<br><br>
+        "工具为人服务，不是人为工具焦虑。"
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>💬 互动设计</h2>
+      <p><strong>文末问题</strong>：你有 AI 焦虑吗？是什么让你焦虑/不焦虑？留言聊聊</p>
+    </div>
+
+    <div class="footer">
+      <p>📌 这是 AI 实战 Lab 的观点思考系列</p>
+      <p>定位：不追热点，只说真话</p>
+    </div>
+  </div>
+</body>
+</html>
